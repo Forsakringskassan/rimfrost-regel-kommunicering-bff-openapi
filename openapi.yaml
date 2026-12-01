@@ -211,7 +211,7 @@ components:
     GetTaskResponse:
       type: object
       properties:
-        handlaggning_id:
+        handlaggningId:
           type: string
           format: uuid
         kund:
@@ -221,7 +221,7 @@ components:
           items:
             $ref: "#/components/schemas/Ersattning"
       required:
-        - handlaggning_id
+        - handlaggningId
         - kund
         - ersattningar
 
@@ -242,12 +242,12 @@ components:
     Ersattning:
       type: object
       properties:
-        ersattning_id:
+        ersattningId:
           type: string
           format: uuid
         ersattningstyp:
           type: string
-        omfattning_procent:
+        omfattningProcent:
           type: integer
         belopp:
           type: integer
@@ -264,9 +264,9 @@ components:
           type: string
           format: date
       required:
-        - ersattning_id
+        - ersattningId
         - ersattningstyp
-        - omfattning_procent
+        - omfattningProcent
         - belopp
         - berakningsgrund
         - from
@@ -288,12 +288,11 @@ components:
 
     UpdateErsattning:
       type: object
-      description: Fältet ersattningId stavas i camelCase, övriga i snake_case, som i rimfrost-regel-kommunicering-openapi
       properties:
         ersattningId:
           type: string
           format: uuid
-        omfattning_procent:
+        omfattningProcent:
           type: integer
         belopp:
           type: integer
@@ -311,7 +310,7 @@ components:
           format: date
       required:
         - ersattningId
-        - omfattning_procent
+        - omfattningProcent
         - belopp
         - berakningsgrund
         - from
