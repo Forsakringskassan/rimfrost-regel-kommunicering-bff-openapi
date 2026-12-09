@@ -1,3 +1,12 @@
+## 0.1.1 (2026-12-09)
+
+### Bug Fixes
+
+-  Disable generation of root resources ([80b6a](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-bff-openapi/commit/80b6a577acb610f) Lars Persson)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([70d16](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-bff-openapi/commit/70d16a0cbe757f1) renovate[bot])  
 # rimfrost-regel-kommunicering-bff-openapi changelog
 
 Changelog of rimfrost-regel-kommunicering-bff-openapi.
