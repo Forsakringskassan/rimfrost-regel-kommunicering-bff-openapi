@@ -1,3 +1,13 @@
+## 0.2.0 (2026-12-15)
+
+### Features
+
+-  lägg npm-paketet på GitHub Releasen efter Java-delen så att FE:n kan bero på en färdig artefakt (FKPOC-1583) ([1dd18](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-bff-openapi/commit/1dd186684582698) julolsso)  
+
+### Bug Fixes
+
+-  **deps**  update jackson monorepo ([bd198](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-bff-openapi/commit/bd19856d98a0a55) renovate[bot])  
+
 ## 0.1.1 (2026-12-09)
 
 ### Bug Fixes
