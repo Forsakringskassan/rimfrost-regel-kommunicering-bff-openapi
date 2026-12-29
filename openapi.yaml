@@ -97,37 +97,6 @@ paths:
         "503":
           $ref: "#/components/responses/Error"
 
-  /api/task/{handlaggningId}/uppgiftskommentar:
-    patch:
-      tags: [KommuniceringBffController]
-      operationId: patchUppgiftskommentar
-      summary: Spara handläggarens kommentar till uppgiften
-      parameters:
-        - $ref: "#/components/parameters/HandlaggningId"
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: "#/components/schemas/PatchUppgiftskommentarRequest"
-      responses:
-        "204":
-          description: Kommentar sparad
-        "400":
-          $ref: "#/components/responses/Error"
-        "401":
-          $ref: "#/components/responses/Error"
-        "403":
-          $ref: "#/components/responses/Error"
-        "404":
-          $ref: "#/components/responses/Error"
-        "500":
-          $ref: "#/components/responses/Error"
-        "502":
-          $ref: "#/components/responses/Error"
-        "503":
-          $ref: "#/components/responses/Error"
-
   /api/task/{handlaggningId}/done:
     post:
       tags: [KommuniceringBffController]
@@ -331,14 +300,6 @@ components:
     Kommuniceringsutfall:
       type: string
       enum: [NekatBestridande, AccepteratBestridande, KundAccepterat]
-
-    PatchUppgiftskommentarRequest:
-      type: object
-      properties:
-        kommentar:
-          type: string
-      required:
-        - kommentar
 
     GetUppgiftsbeskrivningResponse:
       type: object
